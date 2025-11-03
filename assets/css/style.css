@@ -1,0 +1,51 @@
+h1 {
+    border: 3px solid black;
+    margin: 2% 30%;
+    padding: 2% 2%;
+    border-radius: 10px;
+    text-align: center;
+    background-color: white;
+}
+
+main {
+    margin: 10% 20%;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+#tasktoadd {
+    border: 3px solid black;
+    padding: 5px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+#liste {
+    margin: 1% 0;
+    border: 3px solid black;
+    border-radius: 10px;
+    display: none;
+    
+}
+
+#liste div {
+    border: 3px solid black;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    margin: 1% 2%;
+    padding: 0 10px;
+}
+
+body{
+    background-image: url("../img/13483063.jpg");
+    background-repeat: repeat-y;
+    background-size: 100%;
+}
+
+#tache{
+    width: 700px;
+}
